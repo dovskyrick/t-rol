@@ -4,7 +4,7 @@ name: Deploy website to GitHub Pages
 
 on:
   push:
-    branches: [main]
+    branches: [main, claude/t-rol-website-roadmap-1rnz22]
     paths: ['website/**', '.github/workflows/deploy-pages.yml']
   workflow_dispatch:
 
