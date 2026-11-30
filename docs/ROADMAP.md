@@ -12,7 +12,7 @@ Demonstrate before we promise. Prefer open, auditable tools. Keep systems small 
 Status: in progress. Establish the engineering base: a reproducible training environment, low-cost robot arms, data collection through teleoperation, and documented workflows for imitation learning. Everything we build later rests on this repeatable, well-documented foundation.
 
 ## Phase 1: Flagship demonstrator
-Status: in progress. A desktop robot arm that plays physical chess against people, trained with learned policies rather than hand-coded motion. It shows perception, manipulation and reliability in a public exhibition, end to end.
+Status: in progress. Luigi Cole Kölnmanne, a desktop robot arm that plays physical chess against people. It combines camera perception, a chess engine and precise manipulation, with learned grasping policies as the next step.
 
 ## Phase 2: Public presence
 Status: in progress. Launch t-rol.com with a clear description of our capabilities, a documented flagship project and a simple way to get in touch. The site grows alongside our work, never ahead of it.

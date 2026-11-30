@@ -13,5 +13,6 @@ This repository is public and is part of the company's external communication. T
 
 ## Project
 - `docs/` — roadmap and website plan. Keep planning Markdown here, separate from the code.
-- `website/` and `backoffice/` (planned) — Vite + React + TypeScript + Firebase, same architecture as `dovskyrick/nhecus` and `dovskyrick/dovsky` (`dovsky-alt/`). Deploy: GitHub Pages.
-- Roadmap sections are 34 words each.
+- `website/` — Vite + React + TypeScript + Firebase, same architecture as `dovskyrick/nhecus` and `dovskyrick/dovsky` (`dovsky-alt/`). Public site at `/`, back-office at `/admin/`. Deploy: GitHub Pages. See `website/README.md`.
+- Roadmap sections are 34 words each. `website/src/data/defaults.ts` mirrors `docs/ROADMAP.md`; keep them in sync.
+- The flagship demonstrator is the chess-playing arm **Luigi Cole Kölnmanne**. Its development happens in `dovskyrick/chess-arm`: read it for status updates, never modify it. Describe its capabilities only as far as they actually exist there.
