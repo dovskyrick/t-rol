@@ -43,12 +43,12 @@ export const defaults: SiteData = {
   ],
   projects: [
     {
-      id: 'luigi',
-      name: 'Luigi Cole Kölnmanne',
+      id: 'kevin',
+      name: 'Kevin Jarret',
       tagline: 'Flagship demonstrator: a robot arm that plays chess on a real board.',
       status: 'In development',
       body:
-        'Luigi Cole Kölnmanne is a desktop robot arm that plays chess on a physical board against human opponents. A camera reads the board, a chess engine chooses the reply, and the arm moves the piece.\n\n' +
+        'Kevin Jarret is a desktop robot arm that plays chess on a physical board against human opponents. A camera reads the board, a chess engine chooses the reply, and the arm moves the piece.\n\n' +
         'The project brings perception, planning and manipulation together in one system that has to work in front of an audience, game after game. It is built for exhibition use and will serve as our test bed for learned grasping policies.',
       published: true,
     },
@@ -76,7 +76,7 @@ export const defaults: SiteData = {
     id: "r3",
     heading: "Phase 1: Flagship demonstrator",
     status: "in progress",
-    text: "Luigi Cole Kölnmanne, a desktop robot arm that plays physical chess against people. It combines camera perception, a chess engine and precise manipulation, with learned grasping policies as the next step."
+    text: "Kevin Jarret, a desktop robot arm that plays physical chess against human players. It combines camera perception, a chess engine and precise manipulation, with learned grasping policies as the next step."
   },
   {
     id: "r4",
