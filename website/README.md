@@ -15,5 +15,8 @@ npm run dev        # http://localhost:5173 (back-office: /admin/)
 - `firestore.rules`, `storage.rules`: admin UID list; keep both identical.
 
 ## Deploy
-Push to `main` → GitHub Actions → GitHub Pages (`.github/workflows/deploy-pages.yml`).
-Setup steps: `../docs/HIL-setup.md`.
+- Push to `main` → Firebase Hosting live (`https://t-rol-1c82f.web.app`).
+- Pull requests → temporary Firebase preview URL per PR.
+- Feature branches → GitHub Pages staging (`https://dovskyrick.github.io/t-rol/`).
+
+Setup steps: `../docs/HIL-setup.md`, `../docs/HIL-firebase-hosting.md`.

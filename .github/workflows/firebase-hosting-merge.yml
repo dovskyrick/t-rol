@@ -1,10 +1,11 @@
-# Push to the default branch: build website/ (site + /admin/ back-office) and deploy it to
-# the live Firebase Hosting channel (t-rol-1c82f). Hosting only — rules are published by hand.
+# Push to main: build website/ (site + /admin/ back-office) and deploy it to the live Firebase
+# Hosting channel (t-rol-1c82f). Hosting only — rules are published by hand.
+# Feature branches deploy to GitHub Pages for staging; PRs get temporary Firebase preview URLs.
 name: Deploy live
 
 on:
   push:
-    branches: [main, claude/t-rol-website-roadmap-1rnz22]
+    branches: [main]
     paths: ['website/**', '.github/workflows/firebase-hosting-merge.yml']
   workflow_dispatch:
 

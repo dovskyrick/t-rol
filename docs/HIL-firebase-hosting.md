@@ -1,9 +1,10 @@
 # HIL — Firebase Hosting + t-rol.com
 
-Move the site from GitHub Pages (`https://dovskyrick.github.io/t-rol/`) to **Firebase Hosting**.
-Complete `docs/HIL-setup.md` first if the Firebase project and back-office are not set up yet.
-`website/firebase.json` and Vite are already configured: `public` is `dist`, and the default base
-path is `/` (no `BASE_PATH` needed for Firebase). The project is `t-rol-1c82f`.
+Production runs on **Firebase Hosting** (`t-rol.com`); GitHub Pages remains available as a staging
+surface for feature branches (`https://dovskyrick.github.io/t-rol/`). Complete `docs/HIL-setup.md`
+first if the Firebase project and back-office are not set up yet. `website/firebase.json` and Vite
+are ready: `public` is `dist`, and the default base path is `/` (no `BASE_PATH` for Firebase). The
+project is `t-rol-1c82f`.
 
 ## 1. [x] Firebase project
 The Firebase project is `t-rol-1c82f` (web config already in `website/src/lib/firebase-config.ts`).
@@ -13,9 +14,10 @@ Set up the back-office in `docs/HIL-setup.md` §3 if not done yet.
 Firebase console → your project → Build → Hosting → Get started. Click through the wizard, but
 skip the `firebase init` / `firebase deploy` commands shown at the end.
 
-## 3. [x] First deploy
-Live at **https://t-rol-1c82f.web.app** (and `/admin/`). Future pushes deploy through
-`.github/workflows/firebase-hosting-merge.yml`; the GitHub Actions secret
+## 3. [x] Deploys
+Live at **https://t-rol-1c82f.web.app** (and `/admin/`). Pushes to `main` deploy live through
+`.github/workflows/firebase-hosting-merge.yml`; pull requests get temporary preview URLs through
+`.github/workflows/firebase-hosting-pull-request.yml`. The GitHub Actions secret
 `FIREBASE_SERVICE_ACCOUNT_T_ROL` is configured.
 
 ## 4. [ ] Connect t-rol.com
@@ -37,7 +39,8 @@ the `/admin/` sign-in fails.
 Open `https://t-rol.com` and `https://t-rol.com/admin/`, sign in, save one change, confirm it
 appears on the public site.
 
-## 8. [ ] Retire GitHub Pages
-Once Firebase is live: remove or disable `.github/workflows/deploy-pages.yml`, then repo
-Settings → Pages → Unpublish site / source *None*. The `BASE_PATH` repo variable is no longer
-needed. Also update the Privacy page text that says the site is hosted on GitHub Pages.
+## 8. [ ] GitHub Pages staging
+Keep `.github/workflows/deploy-pages.yml` for feature branches: pushes to any branch other than
+`main` publish the build to `https://dovskyrick.github.io/t-rol/` as a shared test surface.
+`main` only deploys to Firebase. Do not point `t-rol.com` to GitHub Pages. Update the Privacy page
+text that says the site is hosted on GitHub Pages to say Firebase Hosting.

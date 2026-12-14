@@ -21,6 +21,6 @@
 - [ ] In the back-office, About & contact: founder name, contact email, location.
 - [ ] Projects: upload a photo of the flagship arm.
 
-## Later: custom domain
-- [ ] Point `t-rol.com` to GitHub Pages and set the `BASE_PATH` variable to `/`.
-- [ ] Or move hosting to Firebase Hosting with `t-rol.com`: see [HIL-firebase-hosting.md](HIL-firebase-hosting.md).
+## Later: custom domain (Firebase Hosting)
+- [ ] Point `t-rol.com` to Firebase Hosting: see [HIL-firebase-hosting.md](HIL-firebase-hosting.md).
+- [ ] GitHub Pages stays at `dovskyrick.github.io/t-rol/` as staging for feature branches.
