@@ -22,4 +22,5 @@
 - [ ] Projects: upload a photo of the flagship arm.
 
 ## Later: custom domain
-- [ ] Point `t-rol.com` to GitHub Pages, set the `BASE_PATH` variable to `/`.
+- [ ] Point `t-rol.com` to GitHub Pages and set the `BASE_PATH` variable to `/`.
+- [ ] Or move hosting to Firebase Hosting with `t-rol.com`: see [HIL-firebase-hosting.md](HIL-firebase-hosting.md).
