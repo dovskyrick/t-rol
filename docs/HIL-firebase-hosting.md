@@ -3,29 +3,20 @@
 Move the site from GitHub Pages (`https://dovskyrick.github.io/t-rol/`) to **Firebase Hosting**.
 Complete `docs/HIL-setup.md` first if the Firebase project and back-office are not set up yet.
 `website/firebase.json` and Vite are already configured: `public` is `dist`, and the default base
-path is `/` (no `BASE_PATH` needed for Firebase).
+path is `/` (no `BASE_PATH` needed for Firebase). The project is `t-rol-1c82f`.
 
-## 1. [ ] Firebase project
-Use the same Firebase project as the back-office (`docs/HIL-setup.md` §3), or create one if needed.
-Note its project ID.
+## 1. [x] Firebase project
+The Firebase project is `t-rol-1c82f` (web config already in `website/src/lib/firebase-config.ts`).
+Set up the back-office in `docs/HIL-setup.md` §3 if not done yet.
 
-## 2. [ ] Turn on Hosting
+## 2. [x] Turn on Hosting
 Firebase console → your project → Build → Hosting → Get started. Click through the wizard, but
 skip the `firebase init` / `firebase deploy` commands shown at the end.
 
-## 3. [ ] First deploy
-Either deploy from your machine, inside `website/`:
-```bash
-npx firebase-tools login
-npx firebase-tools use <project-id>
-npm ci && npm run build
-npx firebase-tools deploy --only hosting
-```
-Or add a GitHub Actions workflow (same pattern as `dovskyrick/nhecus`
-`.github/workflows/firebase-hosting-merge.yml`) with the service-account secret
-`FIREBASE_SERVICE_ACCOUNT_T_ROL` and project ID from step 1.
-
-When it succeeds, check **https://<project-id>.web.app** and **/admin/**.
+## 3. [x] First deploy
+Live at **https://t-rol-1c82f.web.app** (and `/admin/`). Future pushes deploy through
+`.github/workflows/firebase-hosting-merge.yml`; the GitHub Actions secret
+`FIREBASE_SERVICE_ACCOUNT_T_ROL` is configured.
 
 ## 4. [ ] Connect t-rol.com
 Firebase console → Hosting → **Add custom domain** → `t-rol.com`. Repeat for `www.t-rol.com`,
@@ -39,7 +30,7 @@ for `@`, plus what it lists for `www`. Wait for Firebase to say *Connected*; HTT
 
 ## 6. [ ] Authorized login domains
 Firebase console → Authentication → Settings → Authorized domains: make sure `t-rol.com` and
-`www.t-rol.com` are listed (`<project-id>.web.app` and `.firebaseapp.com` usually are). Otherwise
+`www.t-rol.com` are listed (`t-rol-1c82f.web.app` and `.firebaseapp.com` usually are). Otherwise
 the `/admin/` sign-in fails.
 
 ## 7. [ ] Smoke-test

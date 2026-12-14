@@ -1,0 +1,43 @@
+# Push to the default branch: build website/ (site + /admin/ back-office) and deploy it to
+# the live Firebase Hosting channel (t-rol-1c82f). Hosting only — rules are published by hand.
+name: Deploy live
+
+on:
+  push:
+    branches: [main, claude/t-rol-website-roadmap-1rnz22]
+    paths: ['website/**', '.github/workflows/firebase-hosting-merge.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-live
+  cancel-in-progress: false
+
+jobs:
+  build_and_deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: website/package-lock.json
+
+      - name: Build website
+        working-directory: website
+        env:
+          VITE_FORMSPREE_ID: ${{ vars.VITE_FORMSPREE_ID }}
+        run: npm ci && npm run build
+
+      - name: Deploy to live
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_T_ROL }}
+          projectId: t-rol-1c82f
+          entryPoint: website
+          channelId: live

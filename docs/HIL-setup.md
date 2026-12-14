@@ -11,8 +11,8 @@
 - [ ] Re-run the deploy workflow.
 
 ## 3. Firebase (back-office)
-- [ ] Create a Firebase project; add a Web app.
-- [ ] Paste its web config into `website/src/lib/firebase-config.ts`.
+- [x] Create a Firebase project; add a Web app.
+- [x] Paste its web config into `website/src/lib/firebase-config.ts`.
 - [ ] Enable Firestore, Storage, and Email/Password sign-in.
 - [ ] Open `/admin/`, use "Set / forgot password", sign in, copy the UID shown.
 - [ ] Add the UID to `website/firestore.rules` and `website/storage.rules`, then publish both rules.
