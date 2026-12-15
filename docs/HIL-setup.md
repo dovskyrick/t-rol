@@ -6,9 +6,9 @@
 - [ ] Open https://dovskyrick.github.io/t-rol/ after the workflow finishes.
 
 ## 2. Contact form
-- [ ] Create a Formspree form (or reuse the existing inbox).
-- [ ] Settings → Secrets and variables → Actions → Variables: add `VITE_FORMSPREE_ID`.
-- [ ] Re-run the deploy workflow.
+- [x] Create a Formspree form (or reuse the existing inbox).
+- [x] Settings → Secrets and variables → Actions → Variables: add `VITE_FORMSPREE_ID`.
+- [x] Re-run the deploy workflow.
 
 ## 3. Firebase (back-office)
 - [x] Create a Firebase project; add a Web app.

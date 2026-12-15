@@ -14,10 +14,10 @@
 - [x] Open `https://t-rol.com/admin/`, sign in, copy the UID shown.
 - [x] Add the UID to `website/firestore.rules` and `website/storage.rules`, then publish both rules in the console.
 
-## 4. [ ] Contact form
-- [ ] Create or reuse a Formspree form.
-- [ ] GitHub repo → Settings → Secrets and variables → Actions → Variables: add `VITE_FORMSPREE_ID`.
-- [ ] Re-run **Deploy live** (or push a `website/` change to `main`).
+## 4. [x] Contact form
+- [x] Create or reuse a Formspree form.
+- [x] GitHub repo → Settings → Secrets and variables → Actions → Variables: add `VITE_FORMSPREE_ID`.
+- [x] Re-run **Deploy live** (or push a `website/` change to `main`).
 
 ## 5. [ ] Content
 - [ ] Back-office → About & contact: founder name, contact email, location.
