@@ -10,5 +10,5 @@
     ]
   },
   "firestore": { "rules": "firestore.rules" },
-  "storage": { "rules": "storage.rules" }
+  "storage": [{ "bucket": "t-rol-1c82f.firebasestorage.app", "rules": "storage.rules" }]
 }

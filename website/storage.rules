@@ -6,7 +6,7 @@ service firebase.storage {
     function isAdmin() {
       return request.auth != null
         && request.auth.uid in [
-          // 'ADMIN_UID_HERE'
+          'iMW08LYB7Vd8CPSNnzqNEroZKk12'
         ];
     }
 

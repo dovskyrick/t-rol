@@ -18,7 +18,7 @@ export default function Privacy() {
         <h3>Why</h3>
         <p>To reply to your message and discuss a possible engagement, based on your consent and on steps taken at your request before a contract.</p>
         <h3>Who processes it</h3>
-        <p>Form messages are delivered through Formspree, which forwards them by email. The site is hosted on GitHub Pages; its content and images are served from Google Firebase. Fonts load from Google Fonts. These providers may process technical data such as IP addresses to deliver the service.</p>
+        <p>Form messages are delivered through Formspree, which forwards them by email. The site is hosted on Firebase Hosting; its content and images are served from Google Firebase. Fonts load from Google Fonts. These providers may process technical data such as IP addresses to deliver the service.</p>
         <h3>How long</h3>
         <p>Messages are kept for as long as needed to handle your enquiry and any resulting engagement, and deleted on request.</p>
         <h3>Your rights</h3>
